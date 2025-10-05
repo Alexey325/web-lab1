@@ -1,0 +1,715 @@
+Server started: Mon Sep 22 12:49:53 MSK 2025
+=== REQUEST RECEIVED ===
+Response sent
+Server started: Mon Sep 22 13:18:49 MSK 2025
+=== REQUEST RECEIVED ===
+Request body raw: 
+Response sent: {"echo": "", "serverTime": "Mon Sep 22 13:19:04 MSK 2025", "processingMs": 2}
+=== REQUEST RECEIVED ===
+Request body raw: 
+Response sent: {"echo": "", "serverTime": "Mon Sep 22 13:28:58 MSK 2025", "processingMs": 2}
+=== REQUEST RECEIVED ===
+--- readRequestBody() START ---
+ENV CONTENT_LENGTH = null
+ENV REQUEST_METHOD = null
+ENV REQUEST_URI = null
+ENV QUERY_STRING = null
+ENV SERVER_PROTOCOL = null
+ENV HTTP_CONTENT_TYPE = null
+ENV HTTP_CONTENT_LENGTH = null
+ENV SCRIPT_NAME = null
+inStream.fill() OK
+inStream.available() = 16
+No CONTENT_LENGTH, but available() = 16, reading available bytes
+  read chunk 16 bytes
+Read via available total length = 16
+Diagnostic JSON: {"contentLengthEnv": null, "available": 0, "readLength": 16, "body": "{\"test\":\"hello\"}"}
+--- readRequestBody() END ---
+Request body raw: {"contentLengthEnv": null, "available": 0, "readLength": 16, "body": "{\"test\":\"hello\"}"}
+Response sent: {"echo": {"contentLengthEnv": null, "available": 0, "readLength": 16, "body": "{\"test\":\"hello\"}"}, "serverTime": "Mon Sep 22 13:32:30 MSK 2025", "processingMs": 34}
+=== REQUEST RECEIVED ===
+--- readRequestBody() START ---
+ENV CONTENT_LENGTH = null
+ENV REQUEST_METHOD = null
+ENV REQUEST_URI = null
+ENV QUERY_STRING = null
+ENV SERVER_PROTOCOL = null
+ENV HTTP_CONTENT_TYPE = null
+ENV HTTP_CONTENT_LENGTH = null
+ENV SCRIPT_NAME = null
+inStream.fill() OK
+inStream.available() = 16
+No CONTENT_LENGTH, but available() = 16, reading available bytes
+  read chunk 16 bytes
+Read via available total length = 16
+Diagnostic JSON: {"contentLengthEnv": null, "available": 0, "readLength": 16, "body": "{\"test\":\"hello\"}"}
+--- readRequestBody() END ---
+Request body raw: {"contentLengthEnv": null, "available": 0, "readLength": 16, "body": "{\"test\":\"hello\"}"}
+Response sent: {"echo": {"contentLengthEnv": null, "available": 0, "readLength": 16, "body": "{\"test\":\"hello\"}"}, "serverTime": "Mon Sep 22 13:40:12 MSK 2025", "processingMs": 43}
+=== REQUEST RECEIVED ===
+--- readRequestBody() START ---
+ENV CONTENT_LENGTH = null
+ENV REQUEST_METHOD = null
+ENV REQUEST_URI = null
+ENV QUERY_STRING = null
+ENV SERVER_PROTOCOL = null
+ENV HTTP_CONTENT_TYPE = null
+ENV HTTP_CONTENT_LENGTH = null
+ENV SCRIPT_NAME = null
+inStream.fill() OK
+inStream.available() = 16
+No CONTENT_LENGTH, but available() = 16, reading available bytes
+  read chunk 16 bytes
+Read via available total length = 16
+Diagnostic JSON: {"contentLengthEnv": null, "available": 0, "readLength": 16, "body": "{\"test\":\"hello\"}"}
+--- readRequestBody() END ---
+Request body raw: {"contentLengthEnv": null, "available": 0, "readLength": 16, "body": "{\"test\":\"hello\"}"}
+Response sent: {"echo": {"contentLengthEnv": null, "available": 0, "readLength": 16, "body": "{\"test\":\"hello\"}"}, "serverTime": "Mon Sep 22 13:40:16 MSK 2025", "processingMs": 9}
+=== REQUEST RECEIVED ===
+--- readRequestBody() START ---
+ENV CONTENT_LENGTH = null
+ENV REQUEST_METHOD = null
+ENV REQUEST_URI = null
+ENV QUERY_STRING = null
+ENV SERVER_PROTOCOL = null
+ENV HTTP_CONTENT_TYPE = null
+ENV HTTP_CONTENT_LENGTH = null
+ENV SCRIPT_NAME = null
+inStream.fill() OK
+inStream.available() = 16
+No CONTENT_LENGTH, but available() = 16, reading available bytes
+  read chunk 16 bytes
+Read via available total length = 16
+Diagnostic JSON: {"contentLengthEnv": null, "available": 0, "readLength": 16, "body": "{\"test\":\"hello\"}"}
+--- readRequestBody() END ---
+Request body raw: {"contentLengthEnv": null, "available": 0, "readLength": 16, "body": "{\"test\":\"hello\"}"}
+Response sent: {"echo": {"contentLengthEnv": null, "available": 0, "readLength": 16, "body": "{\"test\":\"hello\"}"}, "serverTime": "Mon Sep 22 13:45:50 MSK 2025", "processingMs": 47}
+=== REQUEST RECEIVED ===
+Request body raw: {"test":"hello"}
+Response sent: {"echo": {"test":"hello"}, "serverTime": "Mon Sep 22 13:59:01 MSK 2025", "processingMs": 1}
+=== REQUEST RECEIVED ===
+Request body raw: {"test":"hello"}
+Response sent: {"echo": {"test":"hello"}, "serverTime": "Mon Sep 22 15:26:08 MSK 2025", "processingMs": 2}
+=== REQUEST RECEIVED ===
+Request body raw: {"test":"hello"}
+Response sent: {"echo": {"test":"hello"}, "serverTime": "Mon Sep 22 15:31:15 MSK 2025", "processingMs": 2}
+=== REQUEST RECEIVED ===
+Request body raw: {"test":"hello"}
+Parsed coordinates: x=0.0, y=0.0, r=0.0
+Response sent: {"result":"НЕТ","processingMs":27,"echo":"{\"test\":\"hello\"}","serverTime":"Mon Sep 22 15:56:48 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":2,"r":3}
+Parsed coordinates: x=1.0, y=2.0, r=3.0
+Response sent: {"result":"ДА","processingMs":42,"echo":"{\"x\":1,\"y\":2,\"r\":3}","serverTime":"Mon Sep 22 15:58:49 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-2,"y":2,"r":3}
+Parsed coordinates: x=-2.0, y=2.0, r=3.0
+Response sent: {"result":"НЕТ","processingMs":3,"echo":"{\"x\":-2,\"y\":2,\"r\":3}","serverTime":"Mon Sep 22 15:58:58 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-2,"y":2,"r":3}
+Parsed coordinates: x=-2.0, y=2.0, r=3.0
+Response sent: {"result":"НЕТ","processingMs":4,"echo":"{\"x\":-2,\"y\":2,\"r\":3}","serverTime":"Mon Sep 22 15:59:42 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-2,"y":2,"r":3}
+Parsed coordinates: x=-2.0, y=2.0, r=3.0
+Response sent: {"result":"НЕТ","processingMs":1,"echo":"{\"x\":-2,\"y\":2,\"r\":3}","serverTime":"Mon Sep 22 16:00:52 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":3,"y":2,"r":3}
+Parsed coordinates: x=3.0, y=2.0, r=3.0
+Response sent: {"result":"ДА","processingMs":0,"echo":"{\"x\":3,\"y\":2,\"r\":3}","serverTime":"Mon Sep 22 16:00:55 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":3,"y":2,"r":3}
+Parsed coordinates: x=3.0, y=2.0, r=3.0
+Response sent: {"result":"ДА","processingMs":3,"echo":"{\"x\":3,\"y\":2,\"r\":3}","serverTime":"Mon Sep 22 16:02:10 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":7,"r":null}
+Parsed coordinates: x=1.0, y=7.0, r=0.0
+Response sent: {"result":"ДА","processingMs":3,"echo":"{\"x\":1,\"y\":7,\"r\":null}","serverTime":"Mon Sep 22 16:02:21 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":7,"r":3}
+Parsed coordinates: x=1.0, y=7.0, r=3.0
+Response sent: {"result":"ДА","processingMs":0,"echo":"{\"x\":1,\"y\":7,\"r\":3}","serverTime":"Mon Sep 22 16:02:26 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":7,"r":3}
+Parsed coordinates: x=1.0, y=7.0, r=3.0
+Response sent: {"result":"ДА","processingMs":3,"echo":"{\"x\":1,\"y\":7,\"r\":3}","serverTime":"Mon Sep 22 16:03:00 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":7,"r":3}
+Parsed coordinates: x=1.0, y=7.0, r=3.0
+Response sent: {"result":"ДА","processingMs":1,"echo":"{\"x\":1,\"y\":7,\"r\":3}","serverTime":"Mon Sep 22 16:13:52 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":2,"r":3}
+Parsed coordinates: x=1, y=2, r=3
+Response sent: {"result":"true","processingMs":3,"echo":"{\"x\":1,\"y\":2,\"r\":3}","serverTime":"Mon Sep 22 18:15:52 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-5,"y":2,"r":3}
+Parsed coordinates: x=-5, y=2, r=3
+Response sent: {"result":"false","processingMs":1,"echo":"{\"x\":-5,\"y\":2,\"r\":3}","serverTime":"Mon Sep 22 18:16:24 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-5,"y":2,"r":3}
+Parsed coordinates: x=-5, y=2, r=3
+Response sent: {"result":"false","processingMs":1,"echo":"{\"x\":-5,\"y\":2,\"r\":3}","serverTime":"Mon Sep 22 18:17:46 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":0,"y":2,"r":3}
+Parsed coordinates: x=0, y=2, r=3
+Response sent: {"result":"true","processingMs":4,"echo":"{\"x\":0,\"y\":2,\"r\":3}","serverTime":"Tue Sep 23 13:25:15 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":2,"y":4,"r":3}
+Parsed coordinates: x=2, y=4, r=3
+Response sent: {"result":"false","processingMs":1,"echo":"{\"x\":2,\"y\":4,\"r\":3}","serverTime":"Tue Sep 23 13:26:00 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":7,"r":5}
+Parsed coordinates: x=1, y=7, r=5
+Response sent: {"result":"false","processingMs":3,"echo":"{\"x\":1,\"y\":7,\"r\":5}","serverTime":"Tue Sep 23 13:33:47 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":2,"r":4}
+Parsed coordinates: x=1, y=2, r=4
+Response sent: {"result":"true","processingMs":4,"echo":"{\"x\":1,\"y\":2,\"r\":4}","serverTime":"Tue Sep 23 13:45:41 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":2,"r":4}
+Parsed coordinates: x=1, y=2, r=4
+Response sent: {"result":"true","processingMs":1,"echo":"{\"x\":1,\"y\":2,\"r\":4}","serverTime":"Tue Sep 23 13:47:04 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":2,"r":4}
+Parsed coordinates: x=1, y=2, r=4
+Response sent: {"result":"true","processingMs":5,"echo":"{\"x\":1,\"y\":2,\"r\":4}","serverTime":"Tue Sep 23 14:03:19 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":2,"r":4}
+Parsed coordinates: x=1, y=2, r=4
+Response sent: {"result":"true","processingMs":0,"echo":"{\"x\":1,\"y\":2,\"r\":4}","serverTime":"Tue Sep 23 14:03:22 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-1,"y":2,"r":3}
+Parsed coordinates: x=-1, y=2, r=3
+Response sent: {"result":"true","processingMs":0,"echo":"{\"x\":-1,\"y\":2,\"r\":3}","serverTime":"Tue Sep 23 14:03:58 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":2,"y":2,"r":4}
+Parsed coordinates: x=2, y=2, r=4
+Response sent: {"result":"true","processingMs":1,"echo":"{\"x\":2,\"y\":2,\"r\":4}","serverTime":"Tue Sep 23 14:04:23 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":2,"y":4,"r":2}
+Parsed coordinates: x=2, y=4, r=2
+Response sent: {"result":"false","processingMs":1,"echo":"{\"x\":2,\"y\":4,\"r\":2}","serverTime":"Tue Sep 23 14:04:50 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":2,"y":4,"r":5}
+Parsed coordinates: x=2, y=4, r=5
+Response sent: {"result":"true","processingMs":0,"echo":"{\"x\":2,\"y\":4,\"r\":5}","serverTime":"Tue Sep 23 14:04:57 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":3,"y":3,"r":3}
+Parsed coordinates: x=3, y=3, r=3
+Response sent: {"result":"false","processingMs":1,"echo":"{\"x\":3,\"y\":3,\"r\":3}","serverTime":"Tue Sep 23 14:05:09 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":2,"r":2}
+Parsed coordinates: x=1, y=2, r=2
+Response sent: {"result":"false","processingMs":0,"echo":"{\"x\":1,\"y\":2,\"r\":2}","serverTime":"Tue Sep 23 14:05:24 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-2,"y":-2,"r":3}
+Parsed coordinates: x=-2, y=-2, r=3
+Response sent: {"result":"true","processingMs":0,"echo":"{\"x\":-2,\"y\":-2,\"r\":3}","serverTime":"Tue Sep 23 14:05:34 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":-2,"r":3}
+Parsed coordinates: x=1, y=-2, r=3
+Response sent: {"result":"true","processingMs":0,"echo":"{\"x\":1,\"y\":-2,\"r\":3}","serverTime":"Tue Sep 23 14:05:39 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":2,"y":-2,"r":3}
+Parsed coordinates: x=2, y=-2, r=3
+Response sent: {"result":"true","processingMs":0,"echo":"{\"x\":2,\"y\":-2,\"r\":3}","serverTime":"Tue Sep 23 14:05:42 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":2,"y":-1,"r":3}
+Parsed coordinates: x=2, y=-1, r=3
+Response sent: {"result":"true","processingMs":0,"echo":"{\"x\":2,\"y\":-1,\"r\":3}","serverTime":"Tue Sep 23 14:05:47 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":0,"y":0,"r":3}
+Parsed coordinates: x=0, y=0, r=3
+Response sent: {"result":"true","processingMs":1,"echo":"{\"x\":0,\"y\":0,\"r\":3}","serverTime":"Tue Sep 23 14:06:50 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":2,"y":1,"r":3}
+Parsed coordinates: x=2, y=1, r=3
+Response sent: {"result":"true","processingMs":1,"echo":"{\"x\":2,\"y\":1,\"r\":3}","serverTime":"Tue Sep 23 14:07:28 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":2,"y":1,"r":3}
+Parsed coordinates: x=2, y=1, r=3
+Response sent: {"result":"true","processingMs":0,"echo":"{\"x\":2,\"y\":1,\"r\":3}","serverTime":"Tue Sep 23 14:07:42 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":1,"r":2}
+Parsed coordinates: x=1, y=1, r=2
+Response sent: {"result":"true","processingMs":3,"echo":"{\"x\":1,\"y\":1,\"r\":2}","serverTime":"Wed Sep 24 00:30:54 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":1.5,"r":2}
+Parsed coordinates: x=1, y=1.5, r=2
+Response sent: {"result":"true","processingMs":3,"echo":"{\"x\":1,\"y\":1.5,\"r\":2}","serverTime":"Wed Sep 24 01:02:42 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":1.5,"r":2}
+Parsed coordinates: x=1, y=1.5, r=2
+Response sent: {"result":"true","isValidate":true,"processingMs":3,"echo":"{\"x\":1,\"y\":1.5,\"r\":2}","serverTime":"Wed Sep 24 01:03:13 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":4,"r":2}
+Parsed coordinates: x=1, y=4, r=2
+Response sent: {"result":"false","isValidate":false,"processingMs":1,"echo":"{\"x\":1,\"y\":4,\"r\":2}","serverTime":"Wed Sep 24 01:04:14 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":-6,"r":2}
+Parsed coordinates: x=1, y=-6, r=2
+Response sent: {"result":"false","isValidate":false,"processingMs":1,"echo":"{\"x\":1,\"y\":-6,\"r\":2}","serverTime":"Wed Sep 24 01:04:25 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":3,"y":3,"r":3}
+Parsed coordinates: x=3, y=3, r=3
+Response sent: {"result":"false","isValidate":false,"processingMs":2,"echo":"{\"x\":3,\"y\":3,\"r\":3}","serverTime":"2025-09-24T01:07:09.929646"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":3,"y":3,"r":3}
+Parsed coordinates: x=3, y=3, r=3
+Response sent: {"result":"false","isValidate":false,"processingMs":2,"echo":"{\"x\":3,\"y\":3,\"r\":3}","serverTime":"Wed Sep 24 01:07:50 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":2,"y":-2,"r":4}
+Parsed coordinates: x=2, y=-2, r=4
+Response sent: {"result":"true","isValidate":true,"processingMs":3,"echo":"{\"x\":2,\"y\":-2,\"r\":4}","serverTime":"Wed Sep 24 01:14:59 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":2,"y":4,"r":4}
+Parsed coordinates: x=2, y=4, r=4
+Response sent: {"result":"false","isValidate":false,"processingMs":2,"echo":"{\"x\":2,\"y\":4,\"r\":4}","serverTime":"Wed Sep 24 01:46:13 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":2,"y":4,"r":4}
+Parsed coordinates: x=2, y=4, r=4
+Response sent: {"result":"false","isValidate":false,"processingMs":0,"echo":"{\"x\":2,\"y\":4,\"r\":4}","serverTime":"Wed Sep 24 01:46:23 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":0,"y":0,"r":2}
+Parsed coordinates: x=0, y=0, r=2
+Response sent: {"result":"true","isValidate":true,"processingMs":1,"echo":"{\"x\":0,\"y\":0,\"r\":2}","serverTime":"Wed Sep 24 01:47:08 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-1,"y":-1,"r":2}
+Parsed coordinates: x=-1, y=-1, r=2
+Response sent: {"result":"true","isValidate":true,"processingMs":0,"echo":"{\"x\":-1,\"y\":-1,\"r\":2}","serverTime":"Wed Sep 24 01:47:15 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-1,"y":-1,"r":2}
+Parsed coordinates: x=-1, y=-1, r=2
+Response sent: {"result":"false","isValidate":true,"processingMs":2,"serverTime":"Wed Sep 24 01:49:40 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-1,"y":-1,"r":2}
+Parsed coordinates: x=-1, y=-1, r=2
+Response sent: {"result":"false","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 01:49:41 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-1,"y":-1,"r":2}
+Parsed coordinates: x=-1, y=-1, r=2
+Response sent: {"result":"false","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 01:49:41 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-1,"y":-1,"r":2}
+Parsed coordinates: x=-1, y=-1, r=2
+Response sent: {"result":"false","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 01:49:41 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-1,"y":-1,"r":2}
+Parsed coordinates: x=-1, y=-1, r=2
+Response sent: {"result":"false","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 01:49:42 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-1,"y":-1,"r":2}
+Parsed coordinates: x=-1, y=-1, r=2
+Response sent: {"result":"false","isValidate":true,"processingMs":1,"serverTime":"Wed Sep 24 01:49:58 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-1,"y":-1,"r":2}
+Parsed coordinates: x=-1, y=-1, r=2
+Response sent: {"result":"false","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 01:50:59 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-1,"y":-1,"r":2}
+Parsed coordinates: x=-1, y=-1, r=2
+Response sent: {"result":"no","isValidate":true,"processingMs":3,"serverTime":"Wed Sep 24 01:54:03 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":-1,"r":2}
+Parsed coordinates: x=1, y=-1, r=2
+Response sent: {"result":"yes","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 01:54:07 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":2,"r":2}
+Parsed coordinates: x=1, y=2, r=2
+Response sent: {"result":"no","isValidate":true,"processingMs":1,"serverTime":"Wed Sep 24 01:54:11 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":2,"r":3}
+Parsed coordinates: x=1, y=2, r=3
+Response sent: {"result":"yes","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 01:54:16 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-2,"y":2,"r":4}
+Parsed coordinates: x=-2, y=2, r=4
+Response sent: {"result":"yes","isValidate":true,"processingMs":3,"serverTime":"Wed Sep 24 01:54:33 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-2,"y":2.01,"r":4}
+Parsed coordinates: x=-2, y=2.01, r=4
+Response sent: {"result":"no","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 01:54:38 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-2,"y":2.15,"r":4}
+Parsed coordinates: x=-2, y=2.15, r=4
+Response sent: {"result":"no","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 01:54:48 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-2,"y":1.95,"r":4}
+Parsed coordinates: x=-2, y=1.95, r=4
+Response sent: {"result":"yes","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 01:54:54 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-2,"y":7,"r":4}
+Parsed coordinates: x=-2, y=7, r=4
+Response sent: {"result":"no","isValidate":false,"processingMs":0,"serverTime":"Wed Sep 24 01:55:07 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":1,"r":2}
+Parsed coordinates: x=1, y=1, r=2
+Response sent: {"result":"yes","isValidate":true,"processingMs":1,"serverTime":"Wed Sep 24 01:59:31 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":1,"r":2}
+Parsed coordinates: x=1, y=1, r=2
+Response sent: {"result":"yes","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 01:59:54 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":1,"r":2}
+Parsed coordinates: x=1, y=1, r=2
+Response sent: {"result":"yes","isValidate":true,"processingMs":1,"serverTime":"Wed Sep 24 02:01:57 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":1,"r":2}
+Parsed coordinates: x=1, y=1, r=2
+Response sent: {"result":"yes","isValidate":true,"processingMs":1,"serverTime":"Wed Sep 24 02:02:58 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":1,"r":2}
+Parsed coordinates: x=1, y=1, r=2
+Response sent: {"result":"yes","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:03:09 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":1,"r":2}
+Parsed coordinates: x=1, y=1, r=2
+Response sent: {"result":"yes","isValidate":true,"processingMs":1,"serverTime":"Wed Sep 24 02:06:02 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-2,"y":1,"r":2}
+Parsed coordinates: x=-2, y=1, r=2
+Response sent: {"result":"no","isValidate":true,"processingMs":1,"serverTime":"Wed Sep 24 02:06:30 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-2,"y":-2,"r":2}
+Parsed coordinates: x=-2, y=-2, r=2
+Response sent: {"result":"no","isValidate":true,"processingMs":3,"serverTime":"Wed Sep 24 02:07:31 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-1,"y":-2,"r":2}
+Parsed coordinates: x=-1, y=-2, r=2
+Response sent: {"result":"no","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:07:35 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":3,"y":-2,"r":5}
+Parsed coordinates: x=3, y=-2, r=5
+Response sent: {"result":"yes","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:07:41 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":0,"y":-2,"r":3}
+Parsed coordinates: x=0, y=-2, r=3
+Response sent: {"result":"no","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:07:46 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-2,"y":-2,"r":4}
+Parsed coordinates: x=-2, y=-2, r=4
+Response sent: {"result":"no","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:07:53 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":2,"y":-2,"r":4}
+Parsed coordinates: x=2, y=-2, r=4
+Response sent: {"result":"yes","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:07:58 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":2,"y":2,"r":4}
+Parsed coordinates: x=2, y=2, r=4
+Response sent: {"result":"yes","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:08:02 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-1,"y":2,"r":4}
+Parsed coordinates: x=-1, y=2, r=4
+Response sent: {"result":"yes","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:08:06 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-3,"y":2,"r":3}
+Parsed coordinates: x=-3, y=2, r=3
+Response sent: {"result":"no","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:08:11 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-3,"y":2,"r":5}
+Parsed coordinates: x=-3, y=2, r=5
+Response sent: {"result":"yes","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:08:13 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":1,"r":2}
+Parsed coordinates: x=1, y=1, r=2
+Response sent: {"result":"yes","isValidate":true,"processingMs":1,"serverTime":"Wed Sep 24 02:12:52 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":1,"r":3}
+Parsed coordinates: x=1, y=1, r=3
+Response sent: {"result":"yes","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:12:57 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":-1,"r":3}
+Parsed coordinates: x=1, y=-1, r=3
+Response sent: {"result":"yes","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:13:02 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-2,"y":-1,"r":4}
+Parsed coordinates: x=-2, y=-1, r=4
+Response sent: {"result":"no","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:13:08 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":-1,"r":4}
+Parsed coordinates: x=1, y=-1, r=4
+Response sent: {"result":"yes","isValidate":true,"processingMs":1,"serverTime":"Wed Sep 24 02:13:44 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-1,"y":-2,"r":2}
+Parsed coordinates: x=-1, y=-2, r=2
+Response sent: {"result":"no","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:13:54 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":3,"y":2,"r":5}
+Parsed coordinates: x=3, y=2, r=5
+Response sent: {"result":"yes","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:14:07 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":1,"r":3}
+Parsed coordinates: x=1, y=1, r=3
+Response sent: {"result":"yes","isValidate":true,"processingMs":2301291,"serverTime":"Wed Sep 24 02:14:53 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":1,"r":3}
+Parsed coordinates: x=1, y=1, r=3
+Response sent: {"result":"yes","isValidate":true,"processingMs":4,"serverTime":"Wed Sep 24 02:15:48 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":1,"r":3}
+Parsed coordinates: x=1, y=1, r=3
+Response sent: {"result":"yes","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:15:50 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":1,"r":3}
+Parsed coordinates: x=1, y=1, r=3
+Response sent: {"result":"yes","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:15:50 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":1,"r":3}
+Parsed coordinates: x=1, y=1, r=3
+Response sent: {"result":"yes","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:15:51 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":1,"r":3}
+Parsed coordinates: x=1, y=1, r=3
+Response sent: {"result":"yes","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:15:51 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":1,"r":3}
+Parsed coordinates: x=1, y=1, r=3
+Response sent: {"result":"yes","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:15:51 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":1,"r":3}
+Parsed coordinates: x=1, y=1, r=3
+Response sent: {"result":"yes","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:15:51 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":1,"r":3}
+Parsed coordinates: x=1, y=1, r=3
+Response sent: {"result":"yes","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:15:51 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-3,"y":3,"r":4}
+Parsed coordinates: x=-3, y=3, r=4
+Response sent: {"result":"no","isValidate":false,"processingMs":1,"serverTime":"Wed Sep 24 02:15:59 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-3,"y":1,"r":4}
+Parsed coordinates: x=-3, y=1, r=4
+Response sent: {"result":"yes","isValidate":true,"processingMs":2,"serverTime":"Wed Sep 24 02:16:04 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-1,"y":-1,"r":4}
+Parsed coordinates: x=-1, y=-1, r=4
+Response sent: {"result":"no","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:16:16 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":2,"r":3}
+Parsed coordinates: x=1, y=2, r=3
+Response sent: {"result":"ДА","isValidate":true,"processingMs":3,"serverTime":"Wed Sep 24 02:18:00 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-2,"y":2,"r":3}
+Parsed coordinates: x=-2, y=2, r=3
+Response sent: {"result":"НЕТ","isValidate":true,"processingMs":1,"serverTime":"Wed Sep 24 02:18:06 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-2,"y":7,"r":3}
+Parsed coordinates: x=-2, y=7, r=3
+Response sent: {"result":"НЕТ","isValidate":false,"processingMs":4,"serverTime":"Wed Sep 24 02:18:11 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-2,"y":-7,"r":3}
+Parsed coordinates: x=-2, y=-7, r=3
+Response sent: {"result":"НЕТ","isValidate":false,"processingMs":0,"serverTime":"Wed Sep 24 02:18:21 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":0.37,"r":3}
+Parsed coordinates: x=1, y=0.37, r=3
+Response sent: {"result":"ДА","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:18:33 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-3,"y":0.15,"r":5}
+Parsed coordinates: x=-3, y=0.15, r=5
+Response sent: {"result":"ДА","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:18:41 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-3,"y":0.15,"r":1}
+Parsed coordinates: x=-3, y=0.15, r=1
+Response sent: {"result":"НЕТ","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:18:44 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-3,"y":0.15,"r":1}
+Parsed coordinates: x=-3, y=0.15, r=1
+Response sent: {"result":"НЕТ","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:18:45 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-3,"y":0.15,"r":1}
+Parsed coordinates: x=-3, y=0.15, r=1
+Response sent: {"result":"НЕТ","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:18:45 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-3,"y":0.15,"r":1}
+Parsed coordinates: x=-3, y=0.15, r=1
+Response sent: {"result":"НЕТ","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:18:46 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-3,"y":0.15,"r":1}
+Parsed coordinates: x=-3, y=0.15, r=1
+Response sent: {"result":"НЕТ","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:18:46 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-3,"y":0.15,"r":1}
+Parsed coordinates: x=-3, y=0.15, r=1
+Response sent: {"result":"НЕТ","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:18:46 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-3,"y":0.15,"r":1}
+Parsed coordinates: x=-3, y=0.15, r=1
+Response sent: {"result":"НЕТ","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:18:46 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":0.15,"r":1}
+Parsed coordinates: x=1, y=0.15, r=1
+Response sent: {"result":"НЕТ","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:19:01 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-2,"y":0.15,"r":1}
+Parsed coordinates: x=-2, y=0.15, r=1
+Response sent: {"result":"НЕТ","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:19:06 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-2,"y":2,"r":5}
+Parsed coordinates: x=-2, y=2, r=5
+Response sent: {"result":"ДА","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:19:22 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":3,"y":2,"r":3}
+Parsed coordinates: x=3, y=2, r=3
+Response sent: {"result":"НЕТ","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:19:38 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-2,"y":2,"r":1}
+Parsed coordinates: x=-2, y=2, r=1
+Response sent: {"result":"НЕТ","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:19:52 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":2,"r":3}
+Parsed coordinates: x=1, y=2, r=3
+Response sent: {"result":"ДА","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:20:01 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":-2,"r":3}
+Parsed coordinates: x=1, y=-2, r=3
+Response sent: {"result":"НЕТ","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 02:20:06 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":1,"r":2}
+Parsed coordinates: x=1, y=1, r=2
+Response sent: {"result":"ДА","isValidate":true,"processingMs":1,"serverTime":"Wed Sep 24 02:23:08 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":-2,"r":2}
+Parsed coordinates: x=1, y=-2, r=2
+Response sent: {"result":"НЕТ","isValidate":true,"processingMs":2,"serverTime":"Wed Sep 24 02:23:12 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":-10,"r":2}
+Parsed coordinates: x=1, y=-10, r=2
+Response sent: {"result":"НЕТ","isValidate":false,"processingMs":0,"serverTime":"Wed Sep 24 02:23:18 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":null,"y":null,"r":null}
+Parsed coordinates: x=0, y=0, r=0
+Response sent: {"result":"ДА","isValidate":true,"processingMs":9,"serverTime":"Wed Sep 24 11:33:14 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":null,"y":null,"r":null}
+Parsed coordinates: x=0, y=0, r=0
+Response sent: {"result":"ДА","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 11:33:15 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":null,"y":null,"r":null}
+Parsed coordinates: x=0, y=0, r=0
+Response sent: {"result":"ДА","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 11:33:17 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":null,"y":null,"r":null}
+Parsed coordinates: x=0, y=0, r=0
+Response sent: {"result":"ДА","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 11:33:17 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":null,"y":null,"r":null}
+Parsed coordinates: x=0, y=0, r=0
+Response sent: {"result":"ДА","isValidate":true,"processingMs":1,"serverTime":"Wed Sep 24 11:35:17 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":null,"y":null,"r":null}
+Parsed coordinates: x=0, y=0, r=0
+Response sent: {"result":"ДА","isValidate":true,"processingMs":1,"serverTime":"Wed Sep 24 11:39:03 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":null,"y":0,"r":null}
+Parsed coordinates: x=0, y=0, r=0
+Response sent: {"result":"ДА","isValidate":true,"processingMs":2,"serverTime":"Wed Sep 24 11:39:49 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":null,"y":0,"r":3}
+Parsed coordinates: x=0, y=0, r=3
+Response sent: {"result":"ДА","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 11:39:54 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":0,"r":3}
+Parsed coordinates: x=1, y=0, r=3
+Response sent: {"result":"ДА","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 11:39:57 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":null,"y":1,"r":2}
+Parsed coordinates: x=0, y=1, r=2
+Response sent: {"result":"ДА","isValidate":true,"processingMs":1,"serverTime":"Wed Sep 24 11:40:08 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":null,"y":null,"r":null}
+Parsed coordinates: x=0, y=0, r=0
+Response sent: {"result":"ДА","isValidate":true,"processingMs":4,"serverTime":"Wed Sep 24 11:42:59 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":null,"r":3}
+Parsed coordinates: x=1, y=0, r=3
+Response sent: {"result":"ДА","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 11:43:15 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":null,"r":3}
+Parsed coordinates: x=1, y=0, r=3
+Response sent: {"result":"ДА","isValidate":true,"processingMs":1,"serverTime":"Wed Sep 24 11:44:40 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":null,"r":3}
+Parsed coordinates: x=1, y=0, r=3
+Response sent: {"result":"ДА","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 11:44:41 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":1,"y":null,"r":3}
+Parsed coordinates: x=1, y=0, r=3
+Response sent: {"result":"ДА","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 11:44:41 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":0,"y":null,"r":3}
+Parsed coordinates: x=0, y=0, r=3
+Response sent: {"result":"ДА","isValidate":true,"processingMs":1,"serverTime":"Wed Sep 24 11:44:47 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":0,"y":null,"r":3}
+Parsed coordinates: x=0, y=0, r=3
+Response sent: {"result":"ДА","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 11:44:49 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":0,"y":null,"r":3}
+Parsed coordinates: x=0, y=0, r=3
+Response sent: {"result":"ДА","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 11:44:49 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":0,"y":null,"r":3}
+Parsed coordinates: x=0, y=0, r=3
+Response sent: {"result":"ДА","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 11:44:49 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":0,"y":null,"r":3}
+Parsed coordinates: x=0, y=0, r=3
+Response sent: {"result":"ДА","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 11:44:49 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":0,"y":null,"r":1}
+Parsed coordinates: x=0, y=0, r=1
+Response sent: {"result":"ДА","isValidate":true,"processingMs":3,"serverTime":"Wed Sep 24 11:45:42 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":0,"y":null,"r":3}
+Parsed coordinates: x=0, y=0, r=3
+Response sent: {"result":"ДА","isValidate":true,"processingMs":1,"serverTime":"Wed Sep 24 11:46:48 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":0,"y":2,"r":3}
+Parsed coordinates: x=0, y=2, r=3
+Response sent: {"result":"ДА","isValidate":true,"processingMs":1,"serverTime":"Wed Sep 24 11:47:42 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":0,"y":2,"r":3}
+Parsed coordinates: x=0, y=2, r=3
+Response sent: {"result":"ДА","isValidate":true,"processingMs":1,"serverTime":"Wed Sep 24 11:49:36 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":0,"y":7,"r":3}
+Parsed coordinates: x=0, y=7, r=3
+Response sent: {"result":"НЕТ","isValidate":false,"processingMs":0,"serverTime":"Wed Sep 24 11:50:13 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":0,"y":7,"r":4}
+Parsed coordinates: x=0, y=7, r=4
+Response sent: {"result":"НЕТ","isValidate":false,"processingMs":1,"serverTime":"Wed Sep 24 11:54:18 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":0,"y":3,"r":4}
+Parsed coordinates: x=0, y=3, r=4
+Response sent: {"result":"ДА","isValidate":false,"processingMs":0,"serverTime":"Wed Sep 24 11:54:26 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":0,"y":2,"r":4}
+Parsed coordinates: x=0, y=2, r=4
+Response sent: {"result":"ДА","isValidate":true,"processingMs":1,"serverTime":"Wed Sep 24 11:54:36 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-2,"y":2,"r":4}
+Parsed coordinates: x=-2, y=2, r=4
+Response sent: {"result":"ДА","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 11:54:42 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":-2,"y":-2,"r":3}
+Parsed coordinates: x=-2, y=-2, r=3
+Response sent: {"result":"НЕТ","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 11:54:48 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":0,"y":7,"r":4}
+Parsed coordinates: x=0, y=7, r=4
+Response sent: {"result":"НЕТ","isValidate":false,"processingMs":1,"serverTime":"Wed Sep 24 11:56:03 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":0,"y":2,"r":4}
+Parsed coordinates: x=0, y=2, r=4
+Response sent: {"result":"ДА","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 11:56:07 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":0,"y":2,"r":4}
+Parsed coordinates: x=0, y=2, r=4
+Response sent: {"result":"ДА","isValidate":true,"processingMs":0,"serverTime":"Wed Sep 24 11:56:08 MSK 2025"}
+=== REQUEST RECEIVED ===
+Request body raw: {"x":0,"y":3,"r":4}
+Parsed coordinates: x=0, y=3, r=4
+Response sent: {"result":"ДА","isValidate":false,"processingMs":4,"serverTime":"Wed Sep 24 12:18:17 MSK 2025"}

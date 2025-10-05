@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="css/styles.css">
+    <meta charset="UTF-8">
+    <title>Лабораторная №1</title>
+</head>
+<body>
+<table class="structure-table">
+
+    <tr>
+        <td class="header" colspan="4">
+            <h1 id="header-name">Выполнил: Таратенко Алексей</h1>
+            <h1 id="header-group">Группа: P3207</h1>
+            <h1 id="header-var">Вариант: 467675</h1>
+        </td>
+    </tr>
+
+    <tr>
+
+        <td class="change-block">
+            <h2 class="change-title">Изменение X</h2>
+            <form id="x_from">
+
+                <input type="radio" id="x1" name="x_input" value="-5" class="x-input" required>
+                <label for="x1" class="x-label">-5</label><br>
+
+                <input type="radio" id="x2" name="x_input" value="-4" class="x-input">
+                <label for="x2" class="x-label">-4</label><br>
+
+                <input type="radio" id="x3" name="x_input" value="-3" class="x-input">
+                <label for="x3" class="x-label">-3</label><br>
+
+                <input type="radio" id="x4" name="x_input" value="-2" class="x-input">
+                <label for="x4" class="x-label">-2</label><br>
+
+                <input type="radio" id="x5" name="x_input" value="-1" class="x-input">
+                <label for="x5" class="x-label">-1</label><br>
+
+                <input type="radio" id="x6" name="x_input" value="0" class="x-input">
+                <label for="x6" class="x-label">0</label><br>
+
+                <input type="radio" id="x7" name="x_input" value="1" class="x-input">
+                <label for="x7" class="x-label">1</label><br>
+
+                <input type="radio" id="x8" name="x_input" value="2" class="x-input">
+                <label for="x8" class="x-label">2</label><br>
+
+                <input type="radio" id="x9" name="x_input" value="3" class="x-input">
+                <label for="x9" class="x-label">3</label><br>
+
+
+            </form>
+        </td>
+
+        <td class="change-block">
+            <h2 class="change-title">Изменение Y</h2>
+            <form id="y_from" novalidate data-js-form>
+
+                <input type="number" id="y" name="y_input" class="y-input" placeholder="Число от -5 до 3" min="-5" max="3" aria-errormessage="y-errors" required>
+                <label for="y" class="y-label"></label><br>
+
+                <span class="field-errors" id="y-errors" data-js-form-field-errors></span>
+
+            </form>
+        </td>
+
+        <td class="change-block">
+            <h2 class="change-title">Изменение R</h2>
+            <form>
+
+                <input type="radio" id="r1" name="r_input" value="1" class="r-input" required>
+                <label for="r1" class="r-label">1</label><br>
+
+                <input type="radio" id="r2" name="r_input" value="2" class="r-input" >
+                <label for="r2" class="r-label">2</label><br>
+
+                <input type="radio" id="r3" name="r_input" value="3" class="r-input">
+                <label for="r3" class="r-label">3</label><br>
+
+                <input type="radio" id="r4" name="r_input" value="4" class="r-input">
+                <label for="r4" class="r-label">4</label><br>
+
+                <input type="radio" id="r5" name="r_input" value="5" class="r-input">
+                <label for="r5" class="r-label">5</label><br>
+
+            </form>
+        </td>
+
+        <td class="graph" rowspan="2" >
+
+            <canvas id="canvas" width="400" height="400"></canvas>
+
+
+        </td>
+
+    </tr>
+
+    <tr>
+        <td class="button" colspan="3">
+            <button type="button" id="ready-button">Готово</button>
+
+            <span class="field-errors" id="server-errors"></span>
+        </td>
+    </tr>
+
+    <tr>
+        <td class="result" colspan="4">
+            <table id="result-table">
+
+                <tr>
+                    <th>X</th>
+                    <th>Y</th>
+                    <th>R</th>
+                    <th>Попадание</th>
+                    <th>Текущее время</th>
+                    <th>Время работы скрипта (мс)</th>
+                </tr>
+
+                <tbody></tbody>
+
+            </table>
+
+        </td>
+
+    </tr>
+
+</table>
+
+<script src="js/script.js"></script>
+<script src="js/graph.js"></script>
+<script src="js/validation.js"></script>
+</body>
+</html>

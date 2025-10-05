@@ -1,0 +1,7 @@
+package Areas;
+
+import java.math.BigDecimal;
+
+public interface Area {
+    boolean contains(BigDecimal x, BigDecimal y);
+}
